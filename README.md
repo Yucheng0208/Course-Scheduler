@@ -1,10 +1,8 @@
 # 排課系統 Course Scheduler
 
+**繁體中文** | [简体中文](README.zh-CN.md) | [English](README.en.md) | [Tiếng Việt](README.vi.md) | [हिन्दी](README.hi.md)
+
 大學系所用的排課工具。自動避開老師、班級與教室的衝堂，計算老師鐘點，並列印 A4 直式課表。資料存在自己的電腦或伺服器，不需要資料庫，也不需要準備 Excel。
-
-A university course-scheduling app: automatic timetabling, clash checks, teaching-load rules and printable timetables. Your data stays on your own machine.
-
-**介面語言 Languages**：繁體中文、简体中文、English、Tiếng Việt、हिन्दी
 
 ## 版本
 
@@ -18,7 +16,7 @@ A university course-scheduling app: automatic timetabling, clash checks, teachin
 | Docker | `…-Docker.tar.gz` | 見下方說明 |
 | HTML | `Course-Scheduler-….html` | 用瀏覽器開啟，資料存在該瀏覽器 |
 
-程式沒有購買程式碼簽章，Windows 與 macOS 第一次開啟時會出現安全提醒。
+程式沒有購買程式碼簽章，Windows 與 macOS 第一次開啟時會出現安全提醒。HTML 版的資料會隨瀏覽資料一起被清除，請定期匯出備份。
 
 ### Docker
 
@@ -37,7 +35,8 @@ docker compose up -d --build
 - 老師可以／不能排課時段、導師與輔導時間、專長與歷年課程建議
 - 專任、兼任、專案老師的鐘點與超鐘點規則，標準可以自行修改
 - 總覽、快速搜尋（Ctrl／⌘＋K）、深色模式、自訂校徽與配色
-- 每日自動備份，可匯出與匯入 Excel
+- 每日自動備份（桌面版與 Docker），可匯出與匯入 Excel
+- 介面語言：繁體中文、简体中文、English、Tiếng Việt、हिन्दी
 
 ## 資料位置
 
