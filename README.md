@@ -8,13 +8,15 @@ A university course-scheduling app: automatic timetabling, clash checks, teachin
 
 ## 版本
 
+請到 [Releases](https://github.com/Yucheng0208/Course-Scheduler/releases/latest) 下載。
+
 | 版本 | 檔案 | 使用方式 |
 |---|---|---|
-| Windows 10／11 | `排課系統.exe` | 直接執行，以內建的 Edge 開啟獨立視窗 |
-| macOS 13 以上 | `排課系統.dmg` | 拖到「應用程式」，支援 Intel 與 Apple 晶片 |
-| Linux | `排課系統-Linux.tar.gz` | 解壓縮後執行 `sh 安裝.sh`，建議先裝 Chrome 或 Chromium |
-| Docker | `排課系統-Docker.tar.gz` | 見下方說明 |
-| HTML | `排課系統.html` | 用瀏覽器開啟，資料存在該瀏覽器 |
+| Windows 10／11 | `…-Windows-x64.exe` | 直接執行，以內建的 Edge 開啟獨立視窗 |
+| macOS 13 以上 | `…-macOS.dmg` | 拖到「應用程式」，支援 Intel 與 Apple 晶片 |
+| Linux | `…-Linux.tar.gz` | 解壓縮後執行 `sh 安裝.sh`，建議先裝 Chrome 或 Chromium |
+| Docker | `…-Docker.tar.gz` | 見下方說明 |
+| HTML | `Course-Scheduler-….html` | 用瀏覽器開啟，資料存在該瀏覽器 |
 
 程式沒有購買程式碼簽章，Windows 與 macOS 第一次開啟時會出現安全提醒。
 
