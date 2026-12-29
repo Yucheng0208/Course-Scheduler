@@ -4,6 +4,16 @@
 
 面向大学院系的排课工具。自动避开老师、班级与教室的冲突，计算老师课时，并打印 A4 纵向课表。数据保存在自己的电脑或服务器上，不需要数据库，也不需要准备 Excel。
 
+## 界面
+
+![课表](docs/timetable-zh-CN.webp)
+
+| 总览 | 课时（深色模式、收起侧边栏） |
+|---|---|
+| ![总览](docs/overview-zh-CN.webp) | ![课时（深色模式、收起侧边栏）](docs/dark-zh-CN.webp) |
+
+画面中的学校、老师与课程均为虚构。
+
 ## 版本
 
 请到 [Releases](https://github.com/Yucheng0208/Course-Scheduler/releases/latest) 下载。

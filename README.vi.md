@@ -4,6 +4,16 @@
 
 Công cụ xếp thời khóa biểu cho các khoa đại học. Ứng dụng tự động tránh trùng lịch giữa giảng viên, lớp và phòng học, tính giờ giảng và in thời khóa biểu khổ A4 dọc. Dữ liệu nằm trên máy tính hoặc máy chủ của bạn, không cần cơ sở dữ liệu và không cần chuẩn bị tệp Excel.
 
+## Ảnh màn hình
+
+![Thời khóa biểu](docs/timetable-vi.webp)
+
+| Tổng quan | Giờ giảng (chế độ tối, thanh bên thu gọn) |
+|---|---|
+| ![Tổng quan](docs/overview-vi.webp) | ![Giờ giảng (chế độ tối, thanh bên thu gọn)](docs/dark-vi.webp) |
+
+Trường, giảng viên và môn học trong ảnh đều là hư cấu.
+
 ## Các phiên bản
 
 Tải xuống tại [Releases](https://github.com/Yucheng0208/Course-Scheduler/releases/latest).

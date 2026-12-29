@@ -4,6 +4,16 @@
 
 大學系所用的排課工具。自動避開老師、班級與教室的衝堂，計算老師鐘點，並列印 A4 直式課表。資料存在自己的電腦或伺服器，不需要資料庫，也不需要準備 Excel。
 
+## 畫面
+
+![課表](docs/timetable-zh-TW.webp)
+
+| 總覽 | 鐘點（深色模式、收折側邊欄） |
+|---|---|
+| ![總覽](docs/overview-zh-TW.webp) | ![鐘點（深色模式、收折側邊欄）](docs/dark-zh-TW.webp) |
+
+畫面中的學校、老師與課程皆為虛構。
+
 ## 版本
 
 請到 [Releases](https://github.com/Yucheng0208/Course-Scheduler/releases/latest) 下載。

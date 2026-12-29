@@ -4,6 +4,16 @@
 
 A timetabling app for university departments. It avoids clashes between teachers, classes and rooms, calculates teaching loads, and prints A4 portrait timetables. Data stays on your own computer or server. You need neither a database nor a prepared Excel file.
 
+## Screenshots
+
+![Timetable](docs/timetable-en.webp)
+
+| Overview | Teaching load (dark mode, collapsed sidebar) |
+|---|---|
+| ![Overview](docs/overview-en.webp) | ![Teaching load (dark mode, collapsed sidebar)](docs/dark-en.webp) |
+
+The school, teachers and courses shown are fictional.
+
 ## Versions
 
 Download from [Releases](https://github.com/Yucheng0208/Course-Scheduler/releases/latest).
