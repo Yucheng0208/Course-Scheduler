@@ -71,3 +71,9 @@ sh build.sh dist
 ## Tác giả
 
 [Yu-Cheng Chang](https://github.com/Yucheng0208)
+
+## Giấy phép
+
+Copyright © 2026 Yu-Cheng Chang
+
+Dự án dùng giấy phép [GNU GPL 3.0](LICENSE) hoặc phiên bản mới hơn. Bạn có thể sử dụng, sửa đổi và phân phối. Khi phân phối bản đã sửa đổi, bạn phải công khai mã nguồn theo cùng điều khoản. Chương trình không kèm bất kỳ bảo đảm nào.

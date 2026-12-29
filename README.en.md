@@ -71,3 +71,9 @@ sh build.sh dist
 ## Author
 
 [Yu-Cheng Chang](https://github.com/Yucheng0208)
+
+## License
+
+Copyright © 2026 Yu-Cheng Chang
+
+Licensed under the [GNU GPL 3.0](LICENSE) or any later version. You may use, modify and distribute it. If you distribute a modified version, you must release its source code under the same terms. This program comes with no warranty.
