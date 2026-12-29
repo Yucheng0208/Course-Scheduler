@@ -1,0 +1,793 @@
+Thứ Hai
+Thứ Ba
+Thứ Tư
+Thứ Năm
+Thứ Sáu
+Thứ Bảy
+Chủ Nhật
+Giảng viên
+Lớp
+Phòng học
+Mỗi người tính đủ
+Chia đều
+Tùy chỉnh
+Cơ hữu
+Thỉnh giảng
+Hợp đồng dự án
+Giáo sư
+Phó giáo sư
+Trợ lý giáo sư
+Giảng viên
+Đạt
+Miễn đánh giá
+Chưa đạt
+Tên trường
+Tên khoa
+Năm học
+Học kỳ
+Loại học kỳ
+Đợt học đông/hè
+Màu chủ đạo
+Số ngày học mỗi tuần
+Số tiết mỗi ngày
+Nghỉ trưa sau tiết thứ mấy
+Số tiết liên tiếp tối đa của giảng viên
+Số tiết tối đa mỗi ngày của giảng viên
+Số tiết vượt giờ ngày thường cho cơ hữu từ trợ lý giáo sư trở lên
+Số tiết vượt giờ cuối tuần cho cơ hữu từ trợ lý giáo sư trở lên
+Giờ tư vấn mỗi tuần của cố vấn học tập
+Giờ tư vấn mỗi tuần của giảng viên không làm cố vấn
+Số ngày đến trường tối thiểu mỗi tuần của giảng viên cơ hữu
+Số ngày đến trường tối thiểu mỗi tuần của giảng viên hợp đồng dự án
+Tiết liền được qua giờ nghỉ trưa
+Tự đổi sang phòng dự phòng khi trùng lịch
+Số tuần tính thù lao
+Tiết số
+Tên
+Bắt đầu
+Kết thúc
+Logo trường
+Dữ liệu hình ảnh (vui lòng không sửa, hãy thay ở trang Cài đặt)
+Tiết học cuối tuần
+Định mức cơ bản theo chức danh
+Loại hợp đồng
+Chức danh
+Định mức cơ bản
+Mã
+Họ tên
+Giới hạn tiết mỗi tuần
+Giới hạn tiết mỗi ngày
+Đơn giá vượt giờ
+Đánh giá
+Số tiết dạy ngoài trường
+Chuyên môn
+Môn muốn dạy
+Lớp cố vấn
+Phòng chỉ định
+Phòng cố định
+Giờ tư vấn
+Thứ
+Loại
+Xếp tự động
+Tên giảng viên (tham khảo)
+Môn đã dạy
+Môn học
+Giảm giờ
+Lý do
+Số tiết giảm
+Lớp cuối tuần
+Số lớp cùng lúc
+Phòng dự phòng
+Số chỗ ngồi
+Lớp được dùng
+Khung giờ không xếp được
+Phân loại
+Tên (tham khảo)
+Ngoại lệ dùng chung phòng
+Số lớp tối đa
+Ghi chú
+Phân công
+Số tiết mỗi tuần
+Chia tiết liền
+Cách tính giờ đồng giảng
+Giờ của từng giảng viên
+Nhóm tự chọn chung
+Tên lớp (tham khảo)
+Tên môn học (tham khảo)
+Thời khóa biểu
+Mã phân công
+Khối thứ
+Tiết bắt đầu
+Số tiết liên tiếp
+Khóa
+Lớp (tham khảo)
+Môn học (tham khảo)
+Giảng viên (tham khảo)
+Thống kê giờ dạy
+Giảng viên
+Có
+Không
+{0} {1} đợt {2}
+Năm học {0}
+Học kỳ {0}
+Cơ hữu/Hợp đồng dự án
+Chưa nhập loại hợp đồng
+Nghỉ trưa
+Tiết {0}
+Ngày thường
+Cuối tuần
+Tiết {0}
+Chưa chỉ định lớp
+Tự chọn chung (Tự chọn {0})
+Tệp Excel này không có trang tính “老師” và “配課”, không phải thời khóa biểu do Hệ thống xếp thời khóa biểu xuất ra.
+Cài đặt
+Cài đặt “{0}” vượt phạm vi, đã đổi thành {1}.
+Cài đặt “Màu chủ đạo” không phải mã màu hợp lệ (ví dụ #1f5c48), đã dùng màu mặc định.
+Khóa đông
+Khóa hè
+Không tìm thấy trang tính “{0}”, xem như để trống.
+“{0}” thiếu cột “{1}”.
+Dữ liệu hình ảnh trong trang tính “Logo trường” không đầy đủ, đã dùng logo mặc định.
+Có {0} dòng giờ tư vấn bị trùng, rơi vào cuối tuần hoặc ngoài phạm vi tiết học, đã bỏ qua. Giờ tư vấn chỉ được xếp từ Thứ Hai đến Thứ Sáu.
+Giảng viên {0}: không nhận dạng được {1} “{2}”, xem như để trống.
+Phân công {0} có {1} tiết mỗi tuần nhưng tổng các khối tiết liền là {2}, lấy theo chia tiết liền.
+Có {0} dòng trong thời khóa biểu không khớp phân công hoặc thiếu cột, đã bỏ qua.
+Có lớp cuối tuần nhưng chưa có “Tiết học cuối tuần”, nên ràng buộc lớp cuối tuần sẽ không có hiệu lực.
+Mục
+Giá trị
+Mã giảng viên
+Giảm giờ
+Dạy ngoài trường
+Phải dạy
+Thực dạy
+Vượt giờ
+Vượt giờ ngày thường
+Vượt giờ cuối tuần
+Thiếu giờ
+Giới hạn mỗi tuần
+Trạng thái
+Giờ sinh hoạt lớp
+Muốn dạy
+Đã dạy {0} lần{1}
+, gần nhất {0}{1}
+Chuyên môn: 
+Vượt giới hạn
+Không được vượt giờ
+Vượt giờ quá mức
+Giảng viên {0} không được vượt giờ
+Đánh giá: {0}, không được vượt giờ
+Chưa nhập kết quả
+Bình thường
+Chưa thiết lập
+Vừa đủ
+Vượt quá số tiết trong ngày
+Tiết liền bị cắt bởi giờ nghỉ trưa
+Tiết liền bị cắt bởi giờ nghỉ
+Lớp ngày thường và lớp cuối tuần học khác ngày, không thể ghép lớp
+Đây là buổi học ngày thường, không thể xếp vào cuối tuần
+Đây là buổi học cuối tuần, chỉ có thể xếp vào Thứ Bảy, Chủ Nhật
+{0} “{1}” không thể xếp vào {2} {3}
+Giảng viên “{0}” chỉ được dạy tối đa {1} tiết mỗi ngày
+Khối này gồm {0} tiết liên tiếp, vượt giới hạn {1} tiết liên tiếp của giảng viên
+Giảng viên “{0}” dùng cố định phòng “{1}”
+Phòng “{0}” chỉ dành cho {1}
+{0} “{1}” đã có lịch vào {2} ({3})
+Phòng “{0}” đã đầy vào {1} ({2})
+Giảng viên “{0}” sẽ có {1} tiết trong ngày, vượt giới hạn {2} tiết mỗi ngày
+Giảng viên “{0}” sẽ dạy {1} tiết liên tiếp, vượt giới hạn {2} tiết
+Dữ liệu
+Mã {0} {1} bị trùng, vui lòng đổi sang mã khác.
+{0}: không tìm thấy {1} “{2}”.
+Phân công {0}
+{0} chưa chỉ định lớp.
+{0} chưa chỉ định giảng viên.
+{0} chưa chỉ định môn học.
+{0} có số tiết mỗi tuần là 0.
+Lớp được dùng của phòng {0}
+Phòng dự phòng của phòng {0}
+Phân loại “{0}” của khung giờ không xếp được không hợp lệ, hãy nhập giảng viên, phòng học hoặc lớp.
+Thứ hoặc tiết của khung giờ không xếp được {0} không hợp lệ.
+Ngoại lệ dùng chung phòng thứ {0}
+Giờ dạy
+{0} có tổng giảm giờ và dạy ngoài trường là {1} tiết, vượt định mức cơ bản {2} tiết, số tiết phải dạy tính là 0.
+{0} chưa có định mức cơ bản, hãy nhập loại hợp đồng và chức danh, hoặc nhập trực tiếp định mức cơ bản.
+{0}: {1}. {2} tiết, thực dạy {3} tiết.
+Giới hạn mỗi tuần {0}
+Phải dạy {0}
+{0} vượt giờ ngày thường {1} tiết (tối đa {2}), vượt giờ cuối tuần {3} tiết (tối đa {4}), trái quy định.
+{0} thực dạy {1} tiết, vượt giới hạn {2} tiết mỗi tuần.
+{0} thực dạy {1} tiết, thiếu {2} tiết so với số phải dạy.
+Phòng chỉ định của giảng viên {0}
+Lớp cố vấn của giảng viên {0}
+Tư vấn
+Còn {0} giảng viên chưa được xếp giờ tư vấn: {1}{2}. Có thể nhấn “Xếp giờ tư vấn” ở trang Thời khóa biểu để tự động bổ sung.
+{0} ({1}) chỉ có {2} tiết giờ tư vấn, cần xếp {3} tiết.
+Cố vấn học tập
+Không làm cố vấn
+Số ngày đến trường
+{0} chỉ đến trường {1} ngày tính cả dạy và tư vấn, cần ít nhất {2} ngày.
+{0} là giảng viên thỉnh giảng, không cần giờ tư vấn.
+Sức chứa
+{0} “{1}” cần {2} tiết, nhưng theo khung giờ khả dụng {3} chỉ xếp được tối đa {4} tiết, không thể xếp hết.
+và giới hạn mỗi ngày
+Chưa xếp
+{0} khối thứ {1} ({2} tiết) chưa được xếp.
+Trùng lịch
+{0}: vượt quá số ngày mỗi tuần hoặc số tiết mỗi ngày.
+Đổi phòng
+{0}: dùng “{1}”, không phải {2} “{3}”.
+Phòng của lớp
+phòng do giảng viên {0} chỉ định
+phòng ban đầu
+Đang xếp các buổi học
+Đang tối ưu chất lượng
+Đây không phải tệp .xlsx hợp lệ (có thể là .xls bản cũ hoặc có đặt mật khẩu).
+Tệp Excel dùng phương thức nén không được hỗ trợ.
+Đây không phải sổ làm việc Excel hợp lệ.
+Tên môn học
+Tên lớp
+Giảng viên phụ trách
+Trường, khoa, năm học, học kỳ, thời gian các tiết
+Loại hợp đồng, chức danh, đánh giá, khung giờ khả dụng
+Thêm hoặc nhập lớp, đánh dấu lớp cuối tuần
+Loại, số chỗ ngồi, lớp được dùng
+Lớp nào, môn gì, ai dạy, mấy tiết
+Xếp tự động rồi chỉnh tay
+Kiểm tra
+Xác nhận không có trùng lịch và vấn đề giờ dạy
+Mở và lưu tệp
+Mọi thay đổi đều được tự động lưu, không cần chuẩn bị Excel.
+Có thể tạo nhiều thời khóa biểu, ví dụ mỗi học kỳ một bản; ở màn hình bắt đầu có thể sao chép, đổi tên hoặc xóa.
+Nếu nhấn nhầm, hãy nhấn “Hoàn tác” ở phía trên; trước khi xóa luôn có cửa sổ xác nhận.
+Chương trình tự động giữ một bản sao lưu mỗi ngày, nhấn “Mở thư mục” ở màn hình bắt đầu để tìm.
+Máy chủ tự động giữ một bản sao lưu mỗi ngày trong thư mục “備份”.
+Thời khóa biểu được lưu trong trình duyệt này, xóa dữ liệu duyệt web sẽ xóa luôn; hãy định kỳ nhấn “Xuất Excel” để sao lưu.
+Khi đổi máy, nhấn “Xuất Excel”, rồi nhấn “Nhập tệp thời khóa biểu” trên máy mới.
+Tìm nhanh và phím tắt
+: tìm giảng viên, lớp, phòng học, môn học hoặc chức năng.
+: hoàn tác.
+: in thời khóa biểu.
+Có thể đổi ngôn ngữ và chế độ tối ở góc trên bên phải.
+Xếp tự động và chỉnh tay
+Nhấn “Xếp tự động”, hệ thống sẽ tránh trùng lịch của giảng viên, lớp, phòng học và các khung giờ không xếp được.
+Với buổi học muốn giữ, hãy chọn rồi “Khóa” trước, khi xếp lại sẽ không bị di chuyển.
+Chỉnh tay: chọn một buổi học, các ô màu xanh lá là khung giờ xếp được, nhấn vào là xong; cũng có thể kéo thả.
+“Hoán đổi” cho hai buổi học đổi chỗ, “Trả về chưa xếp” đưa buổi học về danh sách chưa xếp.
+Các tiết liền hiển thị thành một dải, chỉ tách ra khi gặp nghỉ trưa hoặc giờ nghỉ dài.
+In thời khóa biểu
+Ở trang Thời khóa biểu, chọn “Lớp”, “Giảng viên” hoặc “Phòng học”, rồi nhấn “In tất cả TKB …”, mỗi bản là một trang A4 dọc.
+Tiêu đề in tên trường, khoa, năm học, học kỳ và tên lớp hoặc giảng viên; sửa ở trang Cài đặt.
+Muốn lưu thành PDF, hãy chọn “Lưu dưới dạng PDF” ở mục đích đến trong cửa sổ in.
+Phân công, lớp ghép và đồng giảng
+Lớp ghép
+: chọn từ hai lớp trở lên, các lớp học cùng giờ cùng phòng, giờ dạy của giảng viên chỉ tính một lần.
+Tự chọn chung toàn khóa
+: ở loại học phần, chọn nhóm như “Tự chọn A”, “Tự chọn B”, các lớp cùng khóa sẽ tự động được chọn. Các nhóm khác nhau có thể xếp cùng khung giờ nhưng không trùng với môn bắt buộc.
+Đồng giảng
+: chọn từ hai giảng viên trở lên, rồi chọn cách tính giờ dạy.
+: nhập bằng dấu cộng, ví dụ 2+1 nghĩa là một buổi hai tiết và một buổi một tiết.
+Sau khi chọn môn học sẽ có danh sách giảng viên gợi ý, theo thứ tự: muốn dạy môn này, từng dạy, chuyên môn phù hợp.
+Khung giờ, phòng và chuyên môn của giảng viên
+Xếp được/Không xếp được
+: chọn loại trước, rồi nhấn hoặc kéo qua các ô. Ô chưa thiết lập đều được xem là xếp được.
+: tự động điền khi phân công và được ưu tiên nhất khi xếp tự động; chọn “Dùng cố định” thì chỉ xếp vào phòng đó.
+Chuyên môn, môn muốn dạy, môn đã dạy
+: dùng để gợi ý giảng viên khi phân công.
+Giảng viên được chia theo nhóm cơ hữu/hợp đồng dự án và thỉnh giảng, rồi sắp theo chức danh.
+Giờ sinh hoạt lớp và giờ tư vấn
+Cố vấn học tập {0} tiết mỗi tuần, giảng viên không làm cố vấn {1} tiết; giảng viên thỉnh giảng không cần giờ tư vấn, cuối tuần cũng không thể xếp.
+Chọn lớp cố vấn trong hồ sơ giảng viên, rồi tô các ô thành “Giờ sinh hoạt lớp” hoặc “Giờ tư vấn”.
+Nút “Xếp giờ tư vấn” ở trang Thời khóa biểu có thể tự động bổ sung vào các tiết trống.
+Tính cả dạy và tư vấn, giảng viên cơ hữu đến trường ít nhất {0} ngày mỗi tuần, hợp đồng dự án {1} ngày.
+Cách tính giờ dạy
+Phải dạy = Định mức cơ bản - Giảm giờ - Dạy ngoài trường
+, phần vượt quá số phải dạy là vượt giờ.
+Định mức cơ bản tự động điền theo loại hợp đồng và chức danh, có thể sửa ở trang Cài đặt.
+Giảng viên cơ hữu phải có đánh giá “Đạt” hoặc “Miễn đánh giá” mới được vượt giờ; hợp đồng dự án thì không được vượt.
+Giảng viên thỉnh giảng không có định mức cơ bản, chỉ tính số tiết thực dạy, miễn không vượt giới hạn mỗi tuần.
+Giảng viên cơ hữu từ trợ lý giáo sư trở lên được vượt tối đa {0} tiết ngày thường và {1} tiết cuối tuần.
+Giảng viên dạy tối đa {0} tiết liên tiếp và {1} tiết mỗi ngày (nhập 0 là không giới hạn).
+Không giới hạn
+Phòng học và trùng lịch
+Có thể đặt loại phòng, số chỗ ngồi, lớp được dùng và khung giờ không dùng được.
+Đổi sang khi đầy
+: sau khi đặt phòng dự phòng, khi trùng lịch sẽ tự động đổi sang.
+Ngoại lệ cho phép dùng chung
+: ở cuối trang Phòng học, chỉ định lớp hoặc môn học nào được dùng cùng một phòng cùng lúc.
+Lớp và lớp cuối tuần
+“Thêm nhanh” cho phép chọn hệ đào tạo rồi nhập khóa hoặc tên lớp; cũng có thể nhập từ Excel, CSV hoặc dán trực tiếp danh sách.
+Lớp được đánh dấu “Lớp cuối tuần” chỉ xếp vào Thứ Bảy, Chủ Nhật; các lớp khác chỉ xếp từ Thứ Hai đến Thứ Sáu.
+Với khóa đông, khóa hè, hãy đổi “Loại học kỳ” ở trang Cài đặt thì mới có mục đợt; nên tạo riêng một thời khóa biểu cho mỗi đợt.
+Nhập môn đã dạy trước đây
+Vào trang Giảng viên, nhấn “Đọc môn đã dạy”.
+Chọn tệp PDF, Excel, CSV thời khóa biểu cũ của giảng viên hoặc lớp; với bản máy tính, hãy đặt vào thư mục vừa mở rồi nhấn “Đọc lại”.
+Bản ghi trùng sẽ không được thêm lại; giảng viên không có trong danh sách sẽ bị bỏ qua và được liệt kê tên. Nếu không có tệp thì bỏ qua bước này.
+Ý nghĩa của trang Kiểm tra
+Phải xử lý
+: ví dụ trùng lịch hoặc vi phạm quy định giờ dạy, số lượng hiển thị ở menu bên trái.
+Nhắc nhở
+: xử lý tùy tình hình, ví dụ thiếu giờ dạy, chưa xếp giờ tư vấn.
+Nhấn “Xem TKB” để đến thẳng giảng viên hoặc lớp có vấn đề.
+Giao diện và logo trường
+Ở trang Cài đặt có thể sửa tên trường, khoa, màu sắc và thay logo trường.
+Logo trường được dùng cả trên màn hình lẫn trên thời khóa biểu in ra.
+Tổng quan
+Đã có thời khóa biểu trùng tên, vui lòng đổi tên khác.
+Không tìm thấy thời khóa biểu này, có thể đã đổi tên hoặc bị xóa.
+Một cửa sổ khác đã sửa thời khóa biểu này.
+Chương trình không phản hồi, vui lòng mở lại Hệ thống xếp thời khóa biểu.
+Đã lưu
+Đang lưu…
+Chưa lưu: một cửa sổ khác đã sửa thời khóa biểu này
+Chưa lưu: hãy nhấn “Lưu” lần nữa hoặc xuất Excel trước
+Cách chia tiết liền của phân công đã thay đổi, {0} khối đã được trả về danh sách chưa xếp.
+Chuẩn bị lưu…
+Các thay đổi này đã được lưu trước đó.
+Đã khôi phục các thay đổi chưa lưu lần trước.
+Cam năng động
+Xanh thông
+Xanh đậm
+Tím chàm
+Đỏ rượu vang
+Nâu cà phê
+Than chì
+Xanh hồ
+Vàng nhạt
+Hệ thống xếp thời khóa biểu
+Vui lòng chọn tệp hình ảnh, ví dụ PNG, JPG hoặc SVG.
+Không đọc được hình này, vui lòng chọn tệp PNG hoặc JPG khác.
+Menu chính
+Đổi chế độ tối
+Hoàn tác
+Đổi TKB
+Tìm kiếm
+Xuất Excel
+Lưu
+Tạo thời khóa biểu mới
+Nhập tệp thời khóa biểu
+Hướng dẫn
+Dữ liệu chỉ lưu trên máy tính này, không tải lên mạng, tự động lưu sau khi sửa.
+Dữ liệu lưu trên máy chủ của riêng bạn, tự động lưu sau khi sửa.
+Dữ liệu lưu trong trình duyệt này, không tải lên mạng, tự động lưu sau khi sửa. Xóa dữ liệu duyệt web sẽ xóa luôn thời khóa biểu, hãy định kỳ nhấn “Xuất Excel” để sao lưu.
+Mở thư mục
+“{0}” có thay đổi chưa lưu từ lần trước.
+Khôi phục thay đổi
+Bỏ
+Sao chép
+Đổi tên
+Xóa
+Tên thời khóa biểu
+Hủy
+Đồng ý
+Ngôn ngữ
+Làm theo các bước để xếp thời khóa biểu đầu tiên
+Đi đến
+Xem TKB
+Xếp tự động
+Tiến độ xếp lịch
+Đã xếp {0}/{1} khối
+Trùng lịch hoặc trái quy định
+Không có vấn đề
+Xử lý tùy tình hình
+Tỷ lệ sử dụng phòng trung bình
+Tổng {0} phòng học
+Số lớp học theo khung giờ
+Ưu tiên xử lý
+Xem tất cả
+Hiện không có vấn đề nào phải xử lý.
+Tỷ lệ sử dụng phòng
+Chưa có phòng học.
+Chức năng
+Trang
+Không tìm thấy mục phù hợp.
+Đi đến {0}
+Thứ tự gợi ý
+Sửa {0}
+Xóa {0}
+{0} tiết
+(lớp ghép)
+Tự chọn chung, Tự chọn {0}
+Đồng giảng
+⚠ Trùng lịch
+(khóa)
+(tiếp)
+{0} tiết liền
+Đổi sang
+Xếp được
+Không được
+Không xếp được
+Chọn thứ
+Bỏ chọn
+Hãy chọn buổi học khác để hoán đổi
+Đã khóa, mở khóa mới di chuyển được
+Nhấn ô màu xanh lá để xếp vào
+Mở khóa
+Trả về chưa xếp
+Hủy hoán đổi
+Hoán đổi
+In tất cả TKB {0}
+Xếp giờ tư vấn
+⚠ Có {0} buổi học trùng lịch hoặc vi phạm ràng buộc:
+Xem lý do
+Chọn {0}
+Trước
+Sau
+Chưa có dữ liệu {0}. Hãy tạo giảng viên, lớp, môn học và phòng học trước, rồi vào “Phân công” để chỉ định môn cho từng lớp.
+Chưa xếp ({0})
+Các buổi học ở đây đã xếp xong.
+Toàn trường còn {0} khối chưa xếp.
+Buổi học này đã khóa, vui lòng mở khóa trước.
+Không thể xếp vào đây:
+Phòng ban đầu đã đầy, đổi sang “{0}”.
+Cả hai buổi học phải được xếp rồi mới hoán đổi được.
+Không thể hoán đổi buổi học đã khóa.
+Không thể hoán đổi:
+Đã hoán đổi.
+Hệ ban ngày
+Hệ vừa làm vừa học
+Hệ thạc sĩ
+Thạc sĩ vừa làm vừa học
+Hệ quốc tế
+Không phân hệ
+{0} ({1} người)
++ Phân công
+{0} {1} · {2} tiết
+Tìm lớp, môn học, giảng viên
+Tìm phân công
+Thêm phân công
+Hãy tạo giảng viên và môn học trước khi thêm phân công.
+Tiết/tuần
+Đã xếp
+Tự chọn chung
+Đồng giảng · {0}
+Không có phân công phù hợp.
+Chưa có phân công, hãy nhấn “Thêm phân công”.
+Đọc môn đã dạy
+Nhập môn đã dạy
+Nhập giảng viên
+Thêm giảng viên
+Nhấn biểu tượng bút chì để sửa hồ sơ giảng viên; nhấn tên môn để sửa phân công, nhấn “+ Phân công” để thêm môn cho giảng viên này.
+Thao tác
+Chuyên môn và môn muốn dạy
+Không xếp được
+Tư vấn
+Ngày đến trường
+Phải dạy
+Thực dạy
+Giới hạn tuần
+Cố vấn {0}
+Cố định
+Chỉ định
+Chưa nhập
+Chưa nhập chuyên môn
+Muốn dạy: 
+Vượt
+Chưa có giảng viên.
+Nhập
+Thêm lớp
+Ví dụ K1A
+Thêm nhanh
+Hệ đào tạo
+Khóa hoặc tên lớp (tự nhập)
+Thêm
+Chưa có lớp.
+Thêm môn học
+Số phân công
+Chưa có môn học.
+Thêm phòng học
+Có thể thêm, sửa hoặc xóa phòng học bất cứ lúc nào. Môn học tại phòng của lớp thì không cần chỉ định phòng.
+Số chỗ
+Số lớp cùng lúc
+Khung giờ không dùng được
+Thêm ngoại lệ
+Số lớp tối đa
+Tất cả phòng học
+Tất cả lớp
+Tất cả môn học
+Không có ngoại lệ. Vượt số lớp cho phép đều bị xem là trùng lịch.
+Phải dạy = Định mức cơ bản - Giảm giờ - Dạy ngoài trường; Vượt giờ = Thực dạy - Phải dạy. Thỉnh giảng không có định mức cơ bản, chỉ tính thực dạy, miễn không vượt giới hạn mỗi tuần. Hợp đồng dự án không được vượt giờ; cơ hữu phải có đánh giá đạt hoặc miễn đánh giá mới được vượt giờ, nếu chưa đạt hoặc chưa nhập thì giới hạn chính là số phải dạy. Cơ hữu từ trợ lý giáo sư trở lên được vượt tối đa {0} tiết ngày thường, {1} tiết cuối tuần; số phải dạy được bù trước bằng tiết ngày thường. Thực dạy tính theo “Phân công”, đồng giảng tính theo cách tính giờ của từng phân công.
+Định mức
+Giảm giờ
+Ngoài trường
+Vượt ngày thường
+Vượt cuối tuần
+Thiếu giờ
+Giới hạn
+Tổng cộng: vượt giờ {0} tiết mỗi tuần.
+Đã tự động xử lý
+Nhắc nhở khi đọc thời khóa biểu
+Không phát hiện vấn đề.
+Mở rộng tất cả
+Thay logo trường
+Có thể dùng PNG, JPG hoặc SVG, hình sẽ tự động thu nhỏ. Thanh tiêu đề và thời khóa biểu in ra sẽ cùng được thay.
+Màu sắc
+Màu tùy chỉnh
+Màu sắc được lưu trong thời khóa biểu này.
+Định mức cơ bản mỗi tuần theo chức danh
+Thỉnh giảng không có định mức cơ bản, dòng thỉnh giảng là giới hạn tiết dạy mỗi tuần; để trống là không giới hạn.
+Tiết học và thời gian
+Áp dụng mẫu tiết học (8 tiết mỗi ngày, bắt đầu 08:10)
+Số tiết mỗi ngày thường (tối đa 20)
+Số tiết mỗi ngày cuối tuần (0 là giống ngày thường, không tách lớp cuối tuần)
+Tạo nhanh thời gian ngày thường
+Tiết đầu bắt đầu
+Số phút mỗi tiết
+Số phút giải lao
+Bắt đầu sau nghỉ trưa (không bắt buộc)
+Tạo thời gian
+Sẽ ghi đè toàn bộ thời gian ngày thường bên dưới, sau đó vẫn có thể sửa từng tiết.
+Học kỳ thường
+Hãy tạo riêng một thời khóa biểu cho phân công và lịch học khóa đông/hè để không lẫn với học kỳ thường.
+Đợt thứ
+(ví dụ 115, hiển thị ở tiêu đề khi in)
+(nhập 1 hoặc 2)
+(tiết; đánh giá phải đạt hoặc miễn đánh giá)
+(tiết; thỉnh giảng không có tư vấn)
+(tính cả dạy và tư vấn; chức danh giảng viên không giới hạn)
+(0 là không có nghỉ trưa)
+(0 là không giới hạn; nghỉ trưa được xem là ngắt quãng)
+(0 là không giới hạn; có thể đặt riêng cho từng giảng viên)
+Gỡ logo trường
+(ngoài biên chế)
+Không áp dụng
+Ngày thường (Thứ Hai đến Thứ Sáu)
+Cuối tuần (Thứ Bảy, Chủ Nhật)
+Thứ tự
+Tiết thứ mấy (chỉ nhập phần ở giữa)
+{0} Thứ tự {1}: đặt làm nghỉ trưa
+{0} Thứ tự {1}: tiết thứ mấy
+Số
+(tiết)
+{0} Thứ tự {1}: {2}
+Ngoại lệ dùng chung
+Chưa có dữ liệu
+Xếp được
+Đã xếp {0} tiết{1}{2}
+/cần xếp {0} tiết ({1})
+; tính cả lịch dạy đã xếp, đến trường {0} ngày/tối thiểu {1} ngày
+Nhấn vào ô hoặc kéo chuột để tô; nhấn vào thứ hoặc tiết để đổi cả hàng.
+Xếp được, không xếp được và giờ tư vấn
+Khung giờ không {0} được
+dùng
+xếp
+Chọn loại cần tô trước, rồi nhấn hoặc kéo qua các ô. {0}
+Tất cả xếp được
+Tất cả không xếp được
+Không xếp được
+Giờ sinh hoạt lớp và giờ tư vấn chỉ được xếp từ Thứ Hai đến Thứ Sáu; giờ sinh hoạt lớp đồng thời giữ khung giờ đó cho lớp cố vấn.
+Ví dụ: học nâng cao, họp bộ môn
+Lý do ghi kèm khi tô (không bắt buộc)
+Giảng viên gợi ý (nhấn để chọn)
+Đã xếp {0} tiết{1}
+/tối đa {0} tiết
+Chưa đặt định mức
+Còn thiếu {0} tiết
+Đã vượt {0} tiết
+Đã đủ giờ
+Không có giảng viên nào muốn dạy, từng dạy hoặc có chuyên môn phù hợp với môn này.
+Phòng cố định
+Dùng cố định
+Ưu tiên dùng
+{0}: khi xếp lịch sẽ tránh các môn bắt buộc của {1}; các nhóm tự chọn khác nhau có thể cùng khung giờ, sinh viên chọn một. Giờ dạy của giảng viên chỉ tính một lần. {2}
+các lớp đã chọn
+Hãy chỉ định phòng học ở trên.
+{0} sẽ học cùng giờ, cùng phòng, giờ dạy của giảng viên chỉ tính một lần. {1}
+Tổng {0} tiết mỗi tuần, chia thành {1} khối.
+{0}: phân công này tính {1} tiết, tổng thực dạy {2} tiết{3}{4}
+, đã vượt giới hạn giờ dạy
+, vượt ngày thường {0} tiết (tối đa {1}), vượt cuối tuần {2} tiết (tối đa {3})
+Chỉ xếp vào phòng này, không đổi sang phòng khác
+Môn đã dạy ({0} mục)
+Thêm môn đã dạy
+Thêm giảm giờ
+Đánh giá (cơ hữu phải đạt hoặc miễn đánh giá mới được vượt giờ)
+Định mức cơ bản mỗi tuần (để trống: theo chức danh, {0})
+chưa có định mức
+Giới hạn tiết dạy mỗi tuần (để trống: theo chức danh, {0})
+Giới hạn tiết mỗi tuần (để trống là không giới hạn)
+Giới hạn tiết mỗi ngày (để trống: theo cài đặt toàn trường, {0})
+Số tiết dạy ngoài trường (nằm trong định mức cơ bản, được trừ vào số phải dạy)
+Phòng chỉ định (ưu tiên nhất khi phân công và xếp tự động)
+Không chỉ định
+Chuyên môn (cách nhau bằng dấu phẩy)
+Ví dụ Xử lý ảnh, Học máy
+Môn muốn dạy (cách nhau bằng dấu phẩy, có thể nhập môn chưa tạo)
+Ví dụ Lập trình, Cấu trúc dữ liệu
+Làm cố vấn cho lớp nào (không có thì không chọn)
+Gỡ
+Lý do giảm giờ
+Lý do, ví dụ cố vấn học tập, kiêm quản lý
+Số tiết
+Lớp cuối tuần (chỉ học Thứ Bảy, Chủ Nhật)
+Loại (ví dụ phòng máy tính, không bắt buộc)
+Số chỗ ngồi (người)
+Lớp được dùng (không chọn là không giới hạn)
+Các phòng lần lượt đổi sang khi đầy
+Thứ tự đổi: {0} (theo thứ tự chọn)
+Khi mọi buổi học trong cùng một tiết đều thỏa các điều kiện dưới đây, có thể vượt số lớp cho phép mà không tính là trùng lịch.
+Lớp (không chọn là tất cả)
+Môn học (không chọn là tất cả)
+Số lớp tối đa (để trống là không giới hạn)
+Ví dụ 2+1+1
+Loại học phần
+Học phần thường
+Chia tiết liền (để trống là toàn bộ tiết đơn)
+Lớp (chọn nhiều để ghép lớp)
+Tự chọn chung toàn khóa (Tự chọn {0})
+Vui lòng chọn
+Giảng viên (chọn nhiều người là đồng giảng)
+Cách tính giờ đồng giảng
+Số tiết tính cho {0}
+người
+Phòng của lớp (không chỉ định)
+Lưu
+Thêm
+Sửa
+Mã không được để trống và không được chứa dấu phẩy, dấu chấm phẩy, dấu hai chấm hoặc dấu bằng.
+Mã này đã được sử dụng.
+Vui lòng nhập tên.
+Số lớp cùng lúc phải ít nhất là 1.
+Vui lòng chọn ít nhất một lớp.
+Vui lòng chọn môn học.
+{0} dùng cố định “{1}”, không thể đổi sang phòng khác.
+Phòng “{0}” chỉ dành cho {1}, vui lòng chọn phòng khác.
+Số tiết mỗi tuần phải ít nhất là 1.
+{0} vượt giờ quá mức: ngày thường vượt {1} tiết (tối đa {2}), cuối tuần vượt {3} tiết (tối đa {4}).
+{0}: {1}. {2} tiết, thêm phân công này sẽ thành {3} tiết.
+Số tiết liền vượt quá số tiết mỗi ngày.
+Tối đa {0} tiết liền (giới hạn liên tiếp của giảng viên), hãy chia thành các khối ngắn hơn, ví dụ {1}+{2}.
+Vui lòng chỉ định ít nhất lớp hoặc môn học. Nếu phòng vốn chứa được nhiều lớp hơn, hãy tăng trực tiếp “Số lớp cùng lúc”.
+Hãy vào “Cài đặt” tạo tiết học cuối tuần trước khi đặt lớp cuối tuần.
+Đóng
+Còn {0} phân công đang sử dụng ({1}), vui lòng sửa các phân công đó trước.
+Vẫn còn thời khóa biểu, phòng chỉ định của giảng viên, phòng dự phòng, lớp được dùng của phòng hoặc ngoại lệ dùng chung đang sử dụng, vui lòng sửa trước.
+ngoại lệ dùng chung này
+Không thể xóa {0}
+Khung giờ không xếp được, giảm giờ, giờ tư vấn và môn đã dạy sẽ bị xóa cùng.
+Khung giờ không xếp được sẽ bị xóa cùng.
+Khung giờ không dùng được sẽ bị xóa cùng.
+Các buổi học đã xếp vào thời khóa biểu sẽ bị gỡ cùng.
+Bạn có chắc muốn xóa {0} không? {1}
+Đã xóa, có thể nhấn “Hoàn tác” để khôi phục.
+Thu hẹp phạm vi thời khóa biểu
+Sẽ có {0}. Bạn có muốn tiếp tục không?
+{0} khối đã xếp bị trả về chưa xếp
+{0} khung giờ không xếp được hoặc giờ tư vấn bị xóa
+Tiếp tục
+Thời khóa biểu có nội dung cần lưu ý
+Còn {0} mục khác, vui lòng xem trang “Kiểm tra”.
+Đã hiểu
+Thời khóa biểu này đã được sửa ở một cửa sổ khác
+Vui lòng chọn bản muốn giữ.
+Xuất bản đang hiển thị trước
+Dùng nội dung đã lưu
+Ghi đè bằng bản đang hiển thị
+Loại
+Cột {0}{1}
+Cập nhật
+Dòng đầu là tiêu đề
+Thêm {0} mục, cập nhật {1} mục, bỏ qua {2} mục
+(trùng, trống hoặc không thay đổi)
+Trang tính
+Cột giảng viên
+Cột môn học
+Cột năm học
+Không nhập
+Cột học kỳ
+Cột mã
+Không có, tự đánh mã
+Cột tên
+Cột loại hợp đồng
+Cột chức danh
+Cột đánh giá
+Cột dạy ngoài trường
+Mã chứa dấu câu, sẽ không được nhập: {0}
+Không tìm thấy các giảng viên này trong danh sách, môn của họ sẽ không được nhập: {0} {1}
+(tổng {0} người)
+Thao tác
+Hợp đồng và chức danh
+Ngoài trường
+Tự động
+Chỉ xem trước 50 mục đầu.
+Nhập {0}
+Chọn tệp, hoặc sao chép từ Excel rồi dán vào bên dưới. {0} {1}
+Chọn tệp Excel hoặc CSV
+Hoặc dán danh sách (mỗi dòng một mục)
+Cần hai cột tên giảng viên và môn học; có thêm năm học, học kỳ thì càng tốt. Khi phân công sẽ ưu tiên gợi ý giảng viên từng dạy.
+Chỉ cần cột tên; nếu có mã thì có thể nhập cùng.
+Nếu dòng tiêu đề có “Loại hợp đồng”, “Chức danh”, “Đánh giá”, “Dạy ngoài trường” thì cũng được nhập.
+Dòng có chữ “Cuối tuần” sẽ được đặt làm lớp cuối tuần.
+CNTT-K1A CNTT-K1B
+Tệp Excel này không có nội dung.
+Vui lòng chọn tệp .xlsx hoặc .csv. Với tệp .xls cũ, hãy dùng Excel lưu lại thành .xlsx trước.
+Đã nhập {0} môn đã dạy.
+Đã nhập {0}: thêm {1} mục, cập nhật {2} mục.
+Môn đã dạy
+Đã đọc {0} môn từ “Môn đã dạy”.
+(tổng {0} mục)
+Đã đọc {0} tệp, thêm
+môn đã dạy.
+Nội dung đã đọc sẽ không được thêm lại. Khi phân công sẽ ưu tiên gợi ý giảng viên từng dạy.
+Thư mục “Môn đã dạy” chưa có tệp nào, không ảnh hưởng đến việc xếp lịch.
+Hãy nhấn “Mở thư mục”, đặt các thời khóa biểu cũ dạng PDF, Excel hoặc CSV vào đó, rồi nhấn “Đọc lại”.
+Không tìm thấy các giảng viên này trong danh sách, đã bỏ qua: {0}
+Không nhận ra giảng viên và môn học trong các tệp này, đã bỏ qua: {0}
+Đọc lại
+Chọn thêm tệp
+Xong
+Xếp lại toàn bộ (giữ các buổi học đã khóa)
+Chỉ xếp phần chưa xếp, giữ nguyên thời khóa biểu hiện có
+Thời gian tính tối đa
+15 giây
+40 giây
+2 phút
+Tự động bổ sung giờ tư vấn và số ngày đến trường sau khi xếp xong
+Sau khi xếp có thể nhấn “Hoàn tác” để trở lại thời khóa biểu ban đầu.
+Có {0} vấn đề dữ liệu, có thể không xếp hết được:
+Bắt đầu xếp
+Đang xếp lịch
+Đang chuẩn bị…
+Dừng, dùng kết quả tốt nhất hiện tại
+{0}: còn {1} khối chưa xếp (tổng {2} khối), đã tính {3} giây
+Còn {0} khối không xếp được, hãy xem lý do ở trang “Kiểm tra”, hoặc nới lỏng ràng buộc rồi xếp lại.
+Đã xếp xong toàn bộ.
+Xếp lịch chưa hoàn tất
+Thời khóa biểu ban đầu không thay đổi.
+Đã tải nội dung mới nhất.
+Thu gọn tất cả
+Bỏ các thay đổi chưa lưu
+Bạn có chắc muốn bỏ các thay đổi chưa lưu lần trước không? Sau khi bỏ sẽ không thể khôi phục.
+Thời khóa biểu của tôi
+Tìm giảng viên, lớp, phòng học, môn học hoặc chức năng
+Vui lòng nhập tên thời khóa biểu.
+Sao chép thời khóa biểu
+bản sao
+Đổi tên thời khóa biểu
+Xóa thời khóa biểu
+Bạn có chắc muốn xóa “{0}” không? Sau khi xóa sẽ không thể khôi phục.
+Bạn có chắc muốn xóa “{0}” không? Sau khi xóa, tệp sẽ được chuyển vào “備份／已刪除” trong thư mục.
+Vẫn còn thay đổi chưa lưu, vui lòng nhấn “Lưu” trước.
+Đã thay logo trường, có thể nhấn “Hoàn tác” để khôi phục.
+Thời khóa biểu in ra sẽ không còn logo trường. Bạn có muốn tiếp tục không?
+Áp dụng mẫu tiết học
+Tên và thời gian các tiết hiện tại sẽ được thay bằng mẫu. Bạn có muốn tiếp tục không?
+Áp dụng
+Vui lòng nhập giờ bắt đầu tiết đầu và số phút mỗi tiết.
+Giờ bắt đầu sau nghỉ trưa sớm hơn giờ kết thúc tiết cuối buổi sáng.
+Đến thứ tự {0} đã quá nửa đêm, hãy giảm số tiết hoặc rút ngắn thời gian.
+Đã tạo thời gian cho từng tiết.
+Đã có “{0}”, vui lòng nhập khóa hoặc tên lớp khác.
+Đã thêm “{0}”.
+Hiện không có giảng viên cơ hữu hoặc hợp đồng dự án nào cần giờ tư vấn.
+Đã xếp {0} tiết giờ tư vấn, có thể nhấn “Hoàn tác” để khôi phục.
+Giờ tư vấn đã được xếp đủ, không cần bổ sung.
+{0} {1} không đủ tiết trống, vui lòng xem trang “Kiểm tra”.
+Xóa môn đã dạy
+Bạn có chắc muốn xóa môn đã dạy “{0}” không? Chỉ có hiệu lực sau khi lưu.
+Xóa giảm giờ
+Bạn có chắc muốn xóa mục giảm giờ “{0}” {1} tiết không? Chỉ có hiệu lực sau khi lưu.
+Chưa nhập lý do
+Thông tin tiêu đề chưa đầy đủ
+Trang “Cài đặt” chưa nhập {0}, tiêu đề khi in sẽ không hiển thị các nội dung này. Bạn có muốn in luôn không?
+In luôn
+(cuối tuần)
+Vẫn còn lớp cuối tuần, vui lòng bỏ thiết lập cuối tuần của các lớp đó trước.
+Tiết này đã đặt làm nghỉ trưa, không xếp lịch.
+Không thể đổi sang phòng này:
+Tên thời khóa biểu quá dài, vui lòng rút ngắn còn tối đa 60 ký tự.
+Tên thời khóa biểu không được chứa các ký tự \ / : * ? " < > | và không được bắt đầu hoặc kết thúc bằng dấu chấm.
+Nội dung thời khóa biểu không đầy đủ, chưa được lưu.
+Thao tác không được hỗ trợ.
+Không tìm thấy tệp.
+Không có chức năng này.
+Kiểm tra cập nhật
+Phiên bản hiện tại: {0}
+Khi kiểm tra chỉ kết nối tới GitHub, không gửi dữ liệu thời khóa biểu.
+Đang kiểm tra…
+Chưa có phiên bản nào được phát hành.
+Bạn đang dùng phiên bản mới nhất.
+Có phiên bản mới: {0}
+Nội dung cập nhật
+Tải xuống
+Không thể kết nối GitHub. Hãy kiểm tra mạng rồi thử lại.
+Thu gọn hoặc mở rộng thanh bên

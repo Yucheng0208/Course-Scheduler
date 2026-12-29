@@ -1,0 +1,793 @@
+Mon
+Tue
+Wed
+Thu
+Fri
+Sat
+Sun
+Teacher
+Class
+Room
+Full hours each
+Split evenly
+Custom
+Full-time
+Part-time
+Contract
+Professor
+Associate Professor
+Assistant Professor
+Lecturer
+Passed
+Exempt
+Not passed
+School name
+Department
+Academic year
+Semester
+Term type
+Winter/summer batch
+Main color
+Teaching days per week
+Periods per day
+Lunch break after period
+Max consecutive periods per teacher
+Max periods per day per teacher
+Weekday overload limit (full-time, assistant professor and above)
+Weekend overload limit (full-time, assistant professor and above)
+Weekly office hours (homeroom advisors)
+Weekly office hours (other teachers)
+Min days on campus (full-time)
+Min days on campus (contract)
+Blocks may span lunch
+Switch to a backup room on clashes
+Paid weeks
+Period
+Name
+Start
+End
+School logo
+Image data (do not edit; change it in Settings)
+Weekend periods
+Base load standards
+Employment
+Rank
+Base load
+Code
+Name
+Weekly load limit
+Daily period limit
+Overload rate
+Evaluation
+Outside teaching
+Expertise
+Preferred courses
+Homeroom class
+Assigned room
+Fixed room
+Office hours
+Day
+Type
+Auto-arranged
+Teacher name (reference)
+Past courses
+Subject
+Load reduction
+Reason
+Reduced periods
+Weekend class
+Classes at once
+Backup room
+Seats
+Restricted to classes
+Unavailable times
+Category
+Name (reference)
+Room sharing exceptions
+Max classes
+Details
+Courses
+Periods per week
+Blocks
+Co-teaching load rule
+Load per teacher
+Elective group
+Class name (reference)
+Subject name (reference)
+Timetable
+Course code
+Block no.
+Start period
+Consecutive periods
+Lock
+Class (reference)
+Subject (reference)
+Teacher (reference)
+Load summary
+Teacher
+Yes
+No
+{0}{1} Batch {2}
+Academic Year {0}
+Semester {0}
+Full-time / contract
+Employment not set
+Lunch
+Period {0}
+Weekday
+Weekend
+Period {0}
+No class set
+ electives (Elective {0})
+This Excel file has no “老師” and “配課” sheets, so it was not exported by Course Scheduler.
+Settings
+Setting “{0}” was out of range and has been changed to {1}.
+“Main color” is not a valid color code (e.g. #1f5c48); the default color is used.
+Winter session
+Summer session
+Sheet “{0}” was not found and is treated as empty.
+“{0}” is missing the “{1}” column.
+The school logo data is incomplete; the default logo is used.
+{0} office-hour rows were duplicated, on a weekend or out of range, and were skipped. Office hours must be Monday to Friday.
+Teacher {0}: {1} “{2}” was not recognized and is treated as empty.
+Course {0} has {1} periods per week but its blocks add up to {2}; the blocks are used.
+{0} timetable rows had no matching course or were incomplete, and were skipped.
+There are weekend classes but no weekend periods, so weekend rules do not apply.
+Item
+Value
+Teacher code
+Reduction
+Outside
+Required
+Actual
+Overload
+Weekday overload
+Weekend overload
+Short
+Weekly limit
+Status
+Homeroom time
+Wants to teach
+Taught {0} times{1}
+, latest {0}{1}
+Expertise: 
+Over limit
+Overload not allowed
+Too much overload
+{0} teachers may not exceed their load
+Evaluation: {0}, so overload is not allowed
+not filled in
+OK
+Not set
+On target
+Outside the periods of the day
+The block spans lunch
+The block spans a long break
+Weekday and weekend classes meet on different days and cannot be combined
+This is a weekday course and cannot be on a weekend
+This is a weekend course and must be on Saturday or Sunday
+{0} “{1}” is unavailable at {2}{3}
+Teacher “{0}” may teach only {1} periods a day
+This block has {0} consecutive periods, over the teacher limit of {1}
+Teacher “{0}” always uses room “{1}”
+Room “{0}” is only for {1}
+{0} “{1}” already has a course at {2} ({3})
+Room “{0}” is full at {1} ({2})
+Teacher “{0}” would teach {1} periods that day, over the daily limit of {2}
+Teacher “{0}” would teach {1} periods in a row, over the limit of {2}
+Data
+{0} code {1} is used twice. Please change one of them.
+{0}: {1} “{2}” was not found.
+Course {0}
+{0} has no class.
+{0} has no teacher.
+{0} has no subject.
+{0} has 0 periods per week.
+Class restriction of room {0}
+Backup room of room {0}
+Unavailable-time category “{0}” is invalid. Use teacher, room or class.
+Unavailable time {0} has an invalid day or period.
+Room sharing exception no. {0}
+Load
+{0}: reductions plus outside teaching total {1}, more than the base load of {2}. Required load is counted as 0.
+{0} has no base load. Set the employment and rank, or enter a base load.
+{0}: {1}. {2}, actual {3}.
+Weekly limit {0}
+Required {0}
+{0} has {1} weekday overload periods (limit {2}) and {3} on weekends (limit {4}), which is over the rules.
+{0} teaches {1} periods, over the weekly limit of {2}.
+{0} teaches {1} periods, {2} fewer than required.
+Assigned room of teacher {0}
+Homeroom class of teacher {0}
+Office hours
+{0} teachers still have no office hours: {1}{2}. Use “Arrange Office Hours” on the Timetable page to fill them in.
+{0} ({1}) has {2} office hours and needs {3}.
+homeroom advisor
+not a homeroom advisor
+Days on campus
+{0} is on campus only {1} days including office hours; at least {2} are needed.
+{0} is part-time and needs no office hours.
+Capacity
+{0} “{1}” needs {2} periods, but available times{3} allow only {4}. This cannot be scheduled.
+ and the daily limit
+Unscheduled
+{0} block {1} ({2} periods) is not scheduled.
+Clash
+{0}: outside the teaching days or periods.
+Room change
+{0}: uses “{1}” instead of {2}“{3}”.
+Class’s own room
+the room assigned to teacher {0}, 
+the planned 
+Placing courses
+Improving quality
+This is not a valid .xlsx file (it may be an old .xls or password-protected).
+This Excel file uses an unsupported compression method.
+This is not a valid Excel workbook.
+Subject name
+Class name
+Instructor
+School, department, term and period times
+Employment, rank, evaluation and available times
+Add or import classes, and mark weekend classes
+Type, seats and class restrictions
+Which class, subject, teacher and how many periods
+Auto-schedule, then fine-tune by hand
+Checks
+Make sure there are no clashes or load problems
+Opening and saving
+Every change is saved automatically. No Excel file is needed.
+You can keep several timetables, for example one per semester. Copy, rename or delete them on the start screen.
+Made a mistake? Use “Undo” at the top. Deleting always asks first.
+A backup is kept every day. Find it with “Open Folder” on the start screen.
+The server keeps a daily backup in the “備份” folder.
+Timetables are kept in this browser and are deleted if you clear browsing data. Use “Export Excel” regularly as a backup.
+To move to another computer, use “Export Excel”, then “Import Timetable” on the new one.
+Quick search and shortcuts
+: search teachers, classes, rooms, courses or features.
+: undo.
+: print timetables.
+Change the language or dark mode at the top right.
+Auto-scheduling and manual changes
+Press “Auto-Schedule”. Clashes and unavailable times of teachers, classes and rooms are avoided.
+Select a course and “Lock” it to keep it in place when you schedule again.
+To move a course, select it and click a green cell, or drag it.
+“Swap” exchanges two courses. “Unschedule” returns a course to the unscheduled list.
+Consecutive periods show as one strip and split only at lunch or long breaks.
+Print timetables
+On the Timetable page choose Class, Teacher or Room, then press the print button. Every sheet is A4 portrait.
+The heading shows the school, department, term and the class or teacher. Change it in Settings.
+To make a PDF, choose “Save as PDF” in the print window.
+Courses, combined classes and co-teaching
+Combined classes
+: choose two or more classes. They share the time and room, and the teacher’s load counts once.
+Grade-wide elective
+: choose a group such as Elective A or B and all classes of that grade are selected. Different groups may share a time slot but never clash with required courses.
+Co-teaching
+: choose two or more teachers, then how the load is counted.
+: use plus signs. 2+1 means one double period and one single.
+After you choose a subject, teachers are suggested in this order: wants to teach it, has taught it, matching expertise.
+Teacher times, rooms and expertise
+Available / unavailable
+: choose the type, then click or drag over cells. Unmarked cells count as available.
+: filled in for new courses and used first when auto-scheduling. Tick “Always use” to allow only that room.
+Expertise, preferred courses and past courses
+: used to suggest teachers for a course.
+Teachers are grouped as full-time/contract and part-time, then sorted by rank.
+Homeroom time and office hours
+Homeroom advisors need {0} periods a week and others {1}. Part-time teachers need none, and weekends are not allowed.
+Choose the homeroom class in the teacher form, then paint cells as “Homeroom time” or “Office hours”.
+“Arrange Office Hours” on the Timetable page fills them into free periods.
+Including office hours, full-time teachers must be on campus {0} days a week and contract teachers {1}.
+How load is counted
+Required = base load − reductions − outside teaching
+. Anything above that is overload.
+Base load follows employment and rank. Change the standards in Settings.
+Full-time teachers need “Passed” or “Exempt” evaluations to take overload. Contract teachers may not.
+Part-time teachers have no base load. Only actual periods count, up to the weekly limit.
+Full-time assistant professors and above: up to {0} overload periods on weekdays and {1} on weekends.
+Teachers have at most {0} periods in a row and {1} a day (0 means no limit).
+no limit
+Rooms and clashes
+Set each room’s type, seats, class restrictions and unavailable times.
+When full, use
+: set backup rooms and the app switches to them on a clash.
+Sharing exceptions
+: at the bottom of the Rooms page, choose which classes or subjects may share a room at the same time.
+Classes and weekend classes
+Use “Quick Add” to choose a program and type the grade or section, or import from Excel, CSV or pasted text.
+Classes marked “Weekend class” meet only on Saturday and Sunday; others only Monday to Friday.
+For winter or summer sessions, change “Term type” in Settings to set the batch. Use a separate timetable for each batch.
+Importing past courses
+Go to the Teachers page and press “Read Past Courses”.
+Choose old teacher or class timetables as PDF, Excel or CSV. In the desktop app, put them in the folder that opens, then press “Read Again”.
+Records already read are not added twice. Teachers not in your list are skipped and named. No files is fine.
+What the Checks page means
+Must fix
+: for example clashes or broken load rules. The menu shows how many there are.
+Reminders
+: handle them as needed, such as low load or missing office hours.
+“View timetable” jumps to the teacher or class with the problem.
+Appearance and logo
+Settings lets you change the school name, department, colors and logo.
+The logo appears on screen and on printed timetables.
+Overview
+A timetable with this name already exists. Please choose another name.
+This timetable was not found. It may have been renamed or deleted.
+Another window has changed this timetable.
+The app is not responding. Please reopen Course Scheduler.
+Saved
+Saving…
+Not saved: another window has changed this timetable
+Not saved: press “Save” again, or export to Excel first
+The blocks changed, so {0} were moved back to the unscheduled list.
+Saving soon…
+These changes had already been saved.
+Your unsaved changes have been restored.
+Orange
+Pine green
+Navy
+Indigo
+Wine red
+Coffee
+Graphite
+Lake blue
+Light yellow
+Course Scheduler
+Please choose an image file, such as PNG, JPG or SVG.
+This image could not be read. Please try another PNG or JPG.
+Main menu
+Dark mode
+Undo
+Timetables
+Search
+Export Excel
+Save
+New Timetable
+Import Timetable
+Guide
+Data stays on this computer, is never uploaded, and is saved automatically.
+Data is stored on your own server and saved automatically.
+Data is stored in this browser, is never uploaded, and is saved automatically. Clearing browsing data also deletes your timetables, so use “Export Excel” regularly as a backup.
+Open Folder
+“{0}” has changes that were not saved last time.
+Restore Changes
+Discard
+Copy
+Rename
+Delete
+Timetable name
+Cancel
+OK
+Language
+Follow these steps to make your first timetable
+Go
+View timetable
+Auto-Schedule
+Progress
+{0} of {1} blocks scheduled
+Clashes or broken rules
+No problems
+Handle as needed
+Average room use
+{0} rooms
+Courses per time slot
+Fix first
+View all
+Nothing needs fixing right now.
+Room use
+No rooms yet.
+Action
+Page
+No matches.
+Go to {0}
+Suggested order
+Edit {0}
+Delete {0}
+{0} periods
+(combined)
+Elective {0}
+Co-taught
+⚠ Clash
+(locked)
+(cont.)
+{0} periods in a row
+Use 
+Free
+No
+Unavailable
+Choose a day
+Deselect
+Click the other course to swap with
+Locked. Unlock it to move it
+Click a green cell to place it
+Unlock
+Unschedule
+Cancel Swap
+Swap
+Print All {0} Timetables
+Arrange Office Hours
+⚠ {0} courses clash or break a scheduling rule: 
+See why
+Choose {0}
+Previous
+Next
+No {0} data yet. Add teachers, classes, subjects and rooms first, then set up each class under “Courses”.
+Unscheduled ({0})
+Everything here is scheduled.
+{0} more blocks are unscheduled overall.
+This course is locked. Unlock it first.
+Cannot be placed here: 
+The planned room is full. Using “{0}” instead.
+Both courses must be scheduled before swapping.
+Locked courses cannot be swapped.
+Cannot swap: 
+Swapped.
+Day
+Evening
+Master’s
+In-service
+International
+No program
+{0} ({1})
++ Course
+{0} {1} · {2} periods
+Search class, subject or teacher
+Search courses
+Add Course
+Add teachers and subjects before adding courses.
+Periods per week
+Scheduled
+Elective group
+Co-taught · {0}
+No matching courses.
+No courses yet. Press “Add Course”.
+Read Past Courses
+Import Past Courses
+Import Teachers
+Add Teacher
+Use the pencil to edit a teacher, click a course name to edit it, or “+ Course” to add one for that teacher.
+Actions
+Expertise and preferred courses
+Unavailable
+Office hours
+Days on campus
+Required
+Actual
+Weekly limit
+Advisor of {0}
+Fixed
+Assigned
+Not set
+No expertise entered
+Prefers: 
+Over
+No teachers yet.
+Import
+Add Class
+e.g. 1A
+Quick Add
+Program
+Grade or section
+Add
+No classes yet.
+Add Subject
+Courses
+No subjects yet.
+Add Room
+Add, edit or remove rooms at any time. Subjects taught in the class’s own room need no room.
+Seats
+Classes at once
+Unavailable times
+Add Exception
+Max classes
+All rooms
+All classes
+All subjects
+No exceptions. Exceeding a room’s capacity always counts as a clash.
+Required = base load − reductions − outside teaching. Overload = actual − required. Part-time teachers have no base load and only need to stay within the weekly limit. Contract teachers may not take overload; full-time teachers need a passed or exempt evaluation, otherwise the required load is their limit. Full-time assistant professors and above may take up to {0} overload periods on weekdays and {1} on weekends, with weekday courses counted toward the required load first. Actual load comes from “Courses”, and co-taught courses use their own load rule.
+Base
+Reduction
+Outside
+Weekday overload
+Weekend overload
+Short
+Limit
+Total: {0} overload periods a week.
+Handled automatically
+Notes from opening the timetable
+No problems found.
+Expand all
+Change Logo
+PNG, JPG or SVG; it is resized automatically. The heading and printed timetables change together.
+Colors
+Custom color
+Colors are saved with this timetable.
+Weekly base load by rank
+Part-time teachers have no base load; their row is the weekly teaching limit. Leave blank for no limit.
+Periods and times
+Use the Template (8 periods a day from 08:10)
+Weekday periods per day (up to 20)
+Weekend periods per day (0 = same as weekdays, no weekend classes)
+Generate weekday times
+First period starts
+Minutes per period
+Minutes between periods
+Afternoon starts (optional)
+Generate Times
+This replaces all weekday times below. You can still edit each one.
+Regular term
+Keep winter and summer sessions in a separate timetable so they do not mix with the regular term.
+Batch no.
+ (e.g. 115; shown on printed headings)
+ (1 or 2)
+ (periods; needs a passed or exempt evaluation)
+ (periods; part-time teachers need none)
+ (including office hours; lecturers have no limit)
+ (0 = no lunch break)
+ (0 = no limit; lunch counts as a break)
+ (0 = no limit; can be set per teacher)
+Remove Logo
+ (outside the regular quota)
+N/A
+Weekdays (Mon–Fri)
+Weekend (Sat, Sun)
+Order
+Period no.
+{0} no. {1}: lunch break
+{0} no. {1}: period number
+Period
+
+{0} no. {1} {2}
+Sharing exception
+No data yet
+Available
+{0} periods set{1}{2}
+ / {0} needed ({1})
+; on campus {0} days including courses / at least {1}
+Click cells or drag to fill them. Click a day or period to switch the whole line.
+Available, unavailable and office hours
+Unavailable {0} times
+use
+teaching
+Choose what to paint, then click or drag over cells. {0}
+All Available
+All Unavailable
+Unavailable
+Homeroom time and office hours must be Monday to Friday. Homeroom time also reserves the homeroom class.
+e.g. training, department meeting
+Reason to record while painting (optional)
+Suggested teachers (click to choose)
+{0} periods assigned{1}
+ / limit {0}
+Load not set
+{0} periods short
+{0} periods over
+Load is full
+No teacher wants, has taught or matches this subject.
+Always uses
+Always use
+Prefers
+{0}: scheduling avoids the required courses of {1}. Different elective groups may share a time slot, since students take only one. The teacher’s load counts once. {2}
+the selected classes
+Assign a room above.
+{0} meet at the same time in the same room. The teacher’s load counts once. {1}
+{0} periods a week in {1} blocks.
+{0}: {1} from this course, {2} in total{3}{4}
+, over the load limit
+, {0} weekday overload (limit {1}) and {2} on weekends (limit {3})
+Only this room; never switch to another
+Past courses ({0})
+Add Past Course
+Add Reduction
+Evaluation (full-time needs passed or exempt for overload)
+Weekly base load (blank = by rank: {0})
+no standard
+Weekly teaching limit (blank = by rank: {0})
+Weekly load limit (blank = no limit)
+Daily period limit (blank = school setting: {0})
+Outside teaching (part of the base load; deducted from required)
+Assigned room (used first for courses and auto-scheduling)
+None
+Expertise (separate with commas)
+e.g. image processing, machine learning
+Preferred courses (separate with commas; subjects need not exist yet)
+e.g. programming, data structures
+Homeroom advisor of (leave blank if none)
+Remove
+Reason for reduction
+Reason, e.g. advisor, administrative duty
+Periods
+Weekend class (meets only on Saturday and Sunday)
+Type (e.g. computer lab, optional)
+Seats
+Restricted to classes (none ticked = no restriction)
+Rooms to use when this one is full
+Order: {0} (as ticked)
+When every course in a period meets these conditions, the room may exceed its capacity without a clash.
+Classes (none ticked = all)
+Subjects (none ticked = all)
+Max classes (blank = no limit)
+e.g. 2+1+1
+Course type
+Regular course
+Blocks (blank = all single periods)
+Classes (choose several to combine them)
+Grade-wide elective (Elective {0})
+Please choose
+Teachers (choose several for co-teaching)
+How co-teaching load is counted
+Periods counted for {0}
+people
+Class’s own room (not assigned)
+Save
+Add
+Edit
+The code cannot be blank or contain list separators, semicolons, colons or equals signs.
+This code is already in use.
+Please enter a name.
+A room must hold at least 1 class at once.
+Please choose at least one class.
+Please choose a subject.
+{0} always uses “{1}” and cannot use another room.
+Room “{0}” is only for {1}. Please choose another room.
+There must be at least 1 period per week.
+{0} has too much overload: {1} on weekdays (limit {2}) and {3} on weekends (limit {4}).
+{0}: {1}. {2}; with this course it would be {3}.
+A block is longer than the periods in a day.
+A block can have at most {0} periods (teacher limit). Split it, for example {1}+{2}.
+Choose at least one class or subject. If the room can simply hold more classes, raise “Classes at once” instead.
+Create weekend periods in “Settings” before marking weekend classes.
+Close
+ is used by {0} courses ({1}). Change those courses first.
+ is used in a timetable, an assigned room, a backup room, a class restriction or a sharing exception. Change those first.
+this sharing exception
+Cannot delete {0}
+ Its unavailable times, reductions, office hours and past courses will also be deleted.
+ Its unavailable times will also be deleted.
+ Its unavailable times will also be deleted.
+ It will also be removed from the timetable.
+Delete {0}?{1}
+Deleted. Use “Undo” to bring it back.
+Shorten the timetable
+This will affect {0}. Continue?
+{0} scheduled blocks moved back to unscheduled
+{0} unavailable or office-hour slots deleted
+Continue
+Some timetable content needs attention
+{0} more. See the “Checks” page.
+Got It
+This timetable was changed in another window
+Choose which version to keep.
+Export This Version First
+Use the Saved Version
+Overwrite with This Version
+other
+Column {0}{1}
+Update
+First row is a heading
+{0} new, {1} updated, {2} skipped
+ (duplicate, blank or unchanged)
+Sheet
+Teacher column
+Subject column
+Academic year column
+Do not import
+Semester column
+Code column
+None, number automatically
+Name column
+Employment column
+Rank column
+Evaluation column
+Outside teaching column
+Codes with punctuation will not be imported: {0}
+These teachers are not in your list, so their courses will not be imported: {0}{1}
+ and others, {0} in total
+Action
+Employment and rank
+Outside
+Auto
+Showing the first 50 rows.
+Import {0}
+Choose a file, or copy from Excel and paste below. {0}{1}
+Choose Excel or CSV File
+Or paste a list (one per line)
+Needs teacher name and subject columns; academic year and semester help. Teachers who taught a course before are suggested first.
+Only a name column is needed. Codes can be imported too.
+Columns titled “Employment”, “Rank”, “Evaluation” or “Outside” are also read.
+Rows with a “Weekend” cell become weekend classes.
+Class 1A Class 1B
+This Excel file is empty.
+Please choose an .xlsx or .csv file. Save old .xls files as .xlsx in Excel first.
+Imported {0} past courses.
+Imported {0}: {1} new, {2} updated.
+Past Courses
+Read {0} past courses from the “Past Courses” folder.
+ and others, {0} in total
+Read {0} files and added
+past courses.
+Content already read is not added again. Teachers who taught a course before are suggested first.
+The “Past Courses” folder is empty. This does not affect scheduling.
+Press “Open Folder”, put old timetables in PDF, Excel or CSV there, then press “Read Again”.
+Skipped teachers not in your list: {0}
+Skipped files with no recognizable teacher and subject: {0}
+Read Again
+Done
+Choose More Files
+Schedule everything again (keep locked courses)
+Only place unscheduled courses; keep the current timetable
+Longest calculation time
+15 seconds
+40 seconds
+2 minutes
+Then fill in office hours and days on campus
+You can “Undo” afterward to return to the original timetable.
+{0} data problems may prevent a complete timetable: 
+Start
+Scheduling
+Preparing…
+Stop and Use the Best Result
+{0}: {1} blocks left of {2}, {3} seconds elapsed
+{0} blocks could not be placed. See “Checks” for the reasons, or relax the limits and try again.
+All courses are scheduled.
+Scheduling did not finish
+The original timetable is unchanged.
+The latest content has been loaded.
+Collapse all
+Discard Unsaved Changes
+Discard the changes that were not saved last time? This cannot be undone.
+My Timetable
+Search teachers, classes, rooms, courses or features
+Please enter a timetable name.
+Copy Timetable
+copy
+Rename Timetable
+Delete Timetable
+Delete “{0}”? This cannot be undone.
+Delete “{0}”? It will be moved to “備份／已刪除” in the data folder.
+Some changes are not saved yet. Press “Save” first.
+Logo changed. Use “Undo” to go back.
+Printed timetables will no longer show a logo. Continue?
+Use the Template Periods
+The current period names and times will be replaced by the template. Continue?
+Apply
+Enter the first start time and the minutes per period.
+The afternoon starts before the last morning period ends.
+Times pass midnight at no. {0}. Use fewer or shorter periods.
+Period times have been generated.
+“{0}” already exists. Enter a different grade or section.
+Added “{0}”.
+No full-time or contract teachers need office hours right now.
+Arranged {0} office hours. Use “Undo” to go back.
+All office hours are already arranged.
+{0}{1} do not have enough free periods. See the “Checks” page.
+Delete Past Course
+Delete the past course “{0}”? This takes effect when you save.
+Delete Reduction
+Delete the reduction “{0}” of {1} periods? This takes effect when you save.
+no reason entered
+Heading details are incomplete
+“Settings” is missing {0}, which will not appear on the printed heading. Print anyway?
+Print Anyway
+ (weekend)
+There are still weekend classes. Turn off their weekend setting first.
+This period is now a lunch break and will not be scheduled.
+Cannot change to this room: 
+The timetable name is too long. Use at most 60 characters.
+Timetable names cannot contain \ / : * ? " < > | or start or end with a period.
+The timetable was incomplete and was not saved.
+Unsupported action.
+File not found.
+This feature does not exist.
+Check for Updates
+Current version: {0}
+Checking only contacts GitHub. No timetable data is sent.
+Checking…
+No version has been released yet.
+You have the latest version.
+New version: {0}
+What’s new
+Download
+Could not reach GitHub. Check your connection and try again.
+Collapse or expand sidebar
